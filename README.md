@@ -39,7 +39,7 @@ My strongest technical foundation is **Java and backend development**. Through i
 
 | Project | Focus |
 | --- | --- |
-| **Citizen Services — Module 2** · [Backend (dev)](https://github.com/JuanmaGuida/Backend-DAMII/tree/dev) · [Infrastructure](https://github.com/AgustinNari/citizen-services-m2-infra) | Collaborative ticket-management platform. I contributed to backend features, API documentation, validation, testing, containerization, and CI/CD configuration. |
+| **Citizen Services - Module 2** · [Backend (dev)](https://github.com/JuanmaGuida/Backend-DAMII/tree/dev) · [Infrastructure](https://github.com/AgustinNari/citizen-services-m2-infra) | Collaborative ticket-management platform. I contributed to backend features, API documentation, validation, testing, containerization, and CI/CD configuration. |
 | **QuickBid** · [Backend](https://github.com/AgustinNari/quickbid-backend) · [Mobile](https://github.com/AgustinNari/quickbid-mobile) | Collaborative mobile auction platform built with Java/Spring Boot, PostgreSQL, React Native, and real-time WebSocket communication. |
 | **KeysHaven** · [Backend](https://github.com/AgustinNari/keyshaven-backend) · [Frontend](https://github.com/AgustinNari/keyshaven-frontend) | Collaborative digital-key marketplace featuring authentication, product management, shopping carts, orders, and seller/admin workflows. |
 | **BreakBuddy** · [Android app](https://github.com/AgustinNari/breakbuddy-android) | Collaborative Kotlin/Firebase application focused on workplace well-being, groups, activities, chat, and reminders. |
